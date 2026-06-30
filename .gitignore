@@ -1,0 +1,10 @@
+.DS_Store
+venv/
+__pycache__/
+*.pyc
+
+# Large model weights. Download separately or place locally before running.
+*.pt
+
+# Local experiment outputs
+runs/
